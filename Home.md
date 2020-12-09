@@ -1,2 +1,2 @@
-* [DMR standards list](standards)
-* [Error detection/correction algorithms](EDC_ECC)
+* [DMR standards list](DMR-standards)
+* [Error detection and correction codes used in DMR](error-detection-and-correction-codes)
